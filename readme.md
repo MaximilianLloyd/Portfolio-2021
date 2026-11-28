@@ -4,7 +4,7 @@ Three.js portfolio built with Vite.
 
 ## Setup
 
-Requires [Node.js](https://nodejs.org/) 24+ and [pnpm](https://pnpm.io/) (a version is pinned in `package.json`, so `corepack enable` is enough).
+Requires [Node.js](https://nodejs.org/) 26+ and [pnpm](https://pnpm.io/) (a version is pinned in `package.json`, so `corepack enable` is enough).
 
 ``` bash
 # Install dependencies (only the first time)
